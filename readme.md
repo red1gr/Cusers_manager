@@ -1,7 +1,7 @@
 # USERS MANAGER
 
-[![GitHub issues](https://img.shields.io/github/issues/red1gr/users_manager?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/users_manager/issues)
-[![GitHub license](https://img.shields.io/github/license/red1gr/users_manager?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/red1gr/Cusers_manager?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/users_manager/issues)
+[![GitHub license](https://img.shields.io/github/license/red1gr/Cusers_manager?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
 
 ## OVERVIEW
 Users Manager is a C-based command-line application designed to manage user records. By utilizing a menu-driven interface and local file storage, the project provides a structured way to handle user data, making it a practical implementation of file I/O and modular programming in C.
@@ -22,8 +22,8 @@ Users Manager is a C-based command-line application designed to manage user reco
 1. **Clone the Repository**
     - Download the source code to your local machine.
     ```bash
-    git clone https://github.com/red1gr/users_manager.git
-    cd "users_manager"
+    git clone https://github.com/red1gr/Cusers_manager.git
+    cd "Cusers_manager"
     ```
 2. **Build**
     ```bash
@@ -31,11 +31,11 @@ Users Manager is a C-based command-line application designed to manage user reco
     ```
     Or without `make`:
     ```bash
-    gcc -std=c11 main.c menu.c user.c utils.c math_tools.c -o users_manager
+    gcc -std=c11 main.c menu.c user.c utils.c math_tools.c -o Cusers_manager
     ```
 3. **Run**
     ```bash
-    ./users_manager
+    ./Cusers_manager
     ```
 
 ## PROJECT STRUCTURE
