@@ -1,0 +1,7 @@
+*.o
+*.a
+*.exe
+users_manager
+users.dat
+.vscode/
+tempCodeRunnerFile.c
