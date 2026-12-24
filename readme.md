@@ -1,6 +1,6 @@
 # USERS MANAGER
 
-[![GitHub issues](https://img.shields.io/github/issues/red1gr/Cusers_manager?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/users_manager/issues)
+[![GitHub issues](https://img.shields.io/github/issues/red1gr/Cusers_manager?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/Cusers_manager/issues)
 [![GitHub license](https://img.shields.io/github/license/red1gr/Cusers_manager?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
 
 ## OVERVIEW
@@ -40,7 +40,7 @@ Users Manager is a C-based command-line application designed to manage user reco
 
 ## PROJECT STRUCTURE
 ```
-users_manager/
+Cusers_manager/
 ├── main.c          # Entry point and main loop
 ├── menu.c / .h     # Menu display and dispatch
 ├── user.c / .h     # User management and file storage
@@ -56,5 +56,5 @@ users_manager/
 THIS PROJECT IS LICENSED UNDER THE [APACHE-2.0](LICENSE) - SEE THE [LICENSE](LICENSE) FILE FOR DETAILS.
 
 ## SUPPORT & CONTACT
-- ISSUES: [GITHUB ISSUES](https://github.com/red1gr/users_manager/issues)
+- ISSUES: [GITHUB ISSUES](https://github.com/red1gr/Cusers_manager/issues)
 - CONTACT: [SUPPORT CONTACT](mailto:mail@red1gr.dev)
